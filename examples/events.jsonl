@@ -1,0 +1,3 @@
+{"type":"signup","user":"u_1","plan":"free"}
+{"type":"click","user":"u_1","target":"pricing"}
+{"type":"upgrade","user":"u_1","plan":"pro"}
